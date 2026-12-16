@@ -1,5 +1,5 @@
 # Reproducibility Guide: ChinMed_CausalNP_MASLD
-
+Metabolic dysfunction-associated steatotic liver disease (MASLD) affects ~30.05% of adults globally and progresses to fibrosis (F3–F4), yet lacks broadly effective multi-target therapies. The Chinese medicine herb pair Astragalus membranaceus and Glycyrrhiza uralensis treats liver fibrosis, but conventional pharmacology rarely links plant biosynthetic pathways and drug-likeness to debiased causal human targets. This study integrates biosynthetic pathway and physicochemical ADME profiling of plant metabolites with a S-IPTW causal network pharmacology framework, expression-matched permutation controls, and cross-cohort liver transcriptomics to overcome hub-degree bias and prioritize reproducible therapeutic targets for MASLD and liver fibrosis.
 
 ## 1. Cross-Platform Directory Routing
 All scripts use `pathlib.Path` via `00_config/config.py` (`get_project_root()`):
